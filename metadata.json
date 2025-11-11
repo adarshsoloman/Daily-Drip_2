@@ -1,0 +1,5 @@
+{
+  "name": "Daily Drip",
+  "description": "An AI-powered daily news digest application that provides a curated summary of top AI and Tech news. Users can generate a fresh digest with a single click.",
+  "requestFramePermissions": []
+}
